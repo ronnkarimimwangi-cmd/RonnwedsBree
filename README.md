@@ -11,7 +11,7 @@ A romantic, playful, mobile-friendly single page made for Babe. Built with plain
 
 ## Personalise the date
 
-Open `index.html` and find the “WHEN”, “TIME” and “WHERE” entries inside `dateDetails`. Replace `[Pick a date]`, `[Pick a time]` and `[Pick a place]` with your plan. The single remaining gallery caption is in the memory photo section.
+On the date section, she taps **Plan our date**, enters a date, time, and place, then sees an **All done** confirmation. She can share the choices from her phone or copy the message into your chat. The static GitHub Pages site does not send or save her choices automatically, so she needs to tap Share or Copy and send them to you. The final section includes the promises and the playful forever buttons. The single remaining gallery caption is in the memory photo section.
 
 ## Music
 
